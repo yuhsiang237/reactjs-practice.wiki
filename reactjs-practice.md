@@ -9,13 +9,33 @@
 * 撈取API
 
 ## commit對應的功能
-* [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382)   
-在此commit中可以知道如何在react中撰寫登入、登出功能。
-* [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
-在此commit中可以知道如何建立reducer，並且從API中抓取資料呈現到畫面上。
-* [94759b4](94759b4bd02a15604b51ebb2f6081b233c14b2aa)  
-在此commit中可以知道整個模板的主架構，即是從React官方建立的空app(npx create-react-app my-app)，並且結合 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的必要部分(redux)部屬成的環境。
-
+### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382)
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout db66e50cfcb27f39001766c70cf0a833aef93382
+npm install
+npm start
+```    
+在此commit中可以知道如何在react中撰寫登入、登出功能。  
+### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
+在此commit中可以知道如何建立reducer，並且從API中抓取資料呈現到畫面上。  
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout bfac4263a8a342ccccd674924236968bdd9c0b5b
+npm install
+npm start
+```
+### [94759b4](94759b4bd02a15604b51ebb2f6081b233c14b2aa)  
+在此commit中可以知道整個模板的主架構，即是從React官方建立的空app(npx create-react-app my-app)，並且結合 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的必要部分(redux)部屬成的環境。  
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout 94759b4bd02a15604b51ebb2f6081b233c14b2aa
+npm install
+npm start
+```    
 ## 學習 React
 
 [codecademy 免費線上課程](https://www.codecademy.com/learn/react-101)  
@@ -26,16 +46,16 @@
 這系列從ES6語法不熟到建置React環境(Day14)、JSX(Day15)、State與props應用(15-24Day)，至結合Redux撰寫reducer(25-30day)
 基本上從14天開始看到30天就有基本的撰寫能力了
 
-[如何寫出漂亮的React組件](https://segmentfault.com/a/1190000007553885)  
-利用React SFC (Stateless Functional Component) ，SFC寫法可以優化無生命週期的component。
+[如何寫出漂亮的React組件](https://segmentfault.com/a/1190000007553885)    
+利用React SFC (Stateless Functional Component) ，SFC寫法可以優化無生命週期的component。  
 
-[React RealWorld](https://github.com/gothinkster/react-redux-realworld-example-app)  
-一個可以在現實中運用的React+Redux範例，含登入登出、CRUD、API管理等等。
+[React RealWorld](https://github.com/gothinkster/react-redux-realworld-example-app)    
+一個可以在現實中運用的React+Redux範例，含登入登出、CRUD、API管理等等。  
  
-[React Core UI](https://coreui.io/react/)  
-一個react sass/scss 免費版型
-
-[Redux教學文件](http://cn.redux.js.org/)  
+[React Core UI](https://coreui.io/react/)   
+一個react sass/scss 免費版型  
+ 
+[Redux教學文件](http://cn.redux.js.org/)   
 了解為何要有redux。  
 應用中所有的state都以一個對象樹的形式儲存在一個單一的store中。唯一改變state的辦法是觸發action，一個描述發生什麼的對象。  
 為了描述action如何改變state tree，你需要編寫reducer。 
