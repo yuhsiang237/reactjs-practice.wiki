@@ -19,6 +19,7 @@ npm install
 npm start
 ```    
 ### demo  
+描述:點擊「登入」按鈕會帶入預設token 12345 登入，在不同頁面切換、使用者關閉瀏覽器重啟都會持續保持登入狀態，點擊「登出」按鈕會將token 12345 清空，完成登出。  
 <img width="550" src="https://i.imgur.com/5K0BugK.gif" />
 
 ### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
@@ -31,6 +32,7 @@ npm install
 npm start
 ```
 ### demo  
+描述:進入頁面時會自動呼叫API，並且可透過「重新資料」按鈕來重新呼叫API取得資料，並渲染到畫面；「清除資料按鈕」則可以清除已撈取的資料。  
 <img width="550" src="https://i.imgur.com/vaviceJ.gif" />
 
 ### [94759b4](94759b4bd02a15604b51ebb2f6081b233c14b2aa)  
@@ -42,6 +44,10 @@ git checkout 94759b4bd02a15604b51ebb2f6081b233c14b2aa
 npm install
 npm start
 ```    
+### demo  
+描述:將空react專案切成左右兩欄，並且有一個nav bar導引欄  
+<img width="550" src="https://i.imgur.com/GvtvGzB.gif" />
+
 ## 學習 React
 
 [codecademy 免費線上課程](https://www.codecademy.com/learn/react-101)  
