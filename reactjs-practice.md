@@ -27,6 +27,9 @@ git checkout bfac4263a8a342ccccd674924236968bdd9c0b5b
 npm install
 npm start
 ```
+### demo  
+<img width="550" src="https://i.imgur.com/vaviceJ.gif" />
+
 ### [94759b4](94759b4bd02a15604b51ebb2f6081b233c14b2aa)  
 在此commit中可以知道整個模板的主架構，即是從React官方建立的空app(npx create-react-app my-app)，並且結合 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的必要部分(redux)部屬成的環境。  
 ```
