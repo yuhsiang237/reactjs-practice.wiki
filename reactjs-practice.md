@@ -10,6 +10,7 @@
 
 ## commit對應的功能
 ### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382)
+在此commit中可以知道如何在react中撰寫登入、登出功能。  
 ```
 git clone https://github.com/unromanticman/reactjs-practice
 cd reactjs-practice/project
@@ -17,7 +18,9 @@ git checkout db66e50cfcb27f39001766c70cf0a833aef93382
 npm install
 npm start
 ```    
-在此commit中可以知道如何在react中撰寫登入、登出功能。  
+### demo  
+<img width="550" src="https://i.imgur.com/5K0BugK.gif" />
+
 ### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
 在此commit中可以知道如何建立reducer，並且從API中抓取資料呈現到畫面上。  
 ```
