@@ -23,7 +23,7 @@ npm start
 <img width="550" src="https://i.imgur.com/5K0BugK.gif" />
 
 ### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
-在此commit中可以知道如何建立reducer，並且從API中抓取資料呈現到畫面上。  
+在此commit中可以知道如何手動建立一個頁面，並且加入reducer管理state，且從API中抓取資料呈現到畫面上。  
 ```
 git clone https://github.com/unromanticman/reactjs-practice
 cd reactjs-practice/project
