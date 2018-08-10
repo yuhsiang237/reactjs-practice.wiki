@@ -9,7 +9,7 @@
 * 撈取API
 
 ## commit對應的功能
-### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382)
+### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382?diff=split)
 在此commit中可以知道如何在react中撰寫登入、登出功能。  
 ```
 git clone https://github.com/unromanticman/reactjs-practice
@@ -22,7 +22,7 @@ npm start
 描述:點擊「登入」按鈕會帶入預設token 12345 登入，在不同頁面切換、使用者關閉瀏覽器重啟都會持續保持登入狀態，點擊「登出」按鈕會將token 12345 清空，完成登出。  
 <img width="550" src="https://i.imgur.com/5K0BugK.gif" />
 
-### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b)  
+### [bfac426](https://github.com/unromanticman/reactjs-practice/commit/bfac4263a8a342ccccd674924236968bdd9c0b5b?diff=split)  
 在此commit中可以知道如何手動建立一個頁面，並且加入reducer管理state，且從API中抓取資料呈現到畫面上。  
 ```
 git clone https://github.com/unromanticman/reactjs-practice
@@ -35,7 +35,7 @@ npm start
 描述:進入頁面時會自動呼叫API，並且可透過「重新資料」按鈕來重新呼叫API取得資料，並渲染到畫面；「清除資料按鈕」則可以清除已撈取的資料。  
 <img width="550" src="https://i.imgur.com/vaviceJ.gif" />
 
-### [94759b4](94759b4bd02a15604b51ebb2f6081b233c14b2aa)  
+### [94759b4](https://github.com/unromanticman/reactjs-practice/commit/94759b4bd02a15604b51ebb2f6081b233c14b2aa?diff=split)  
 在此commit中可以知道整個模板的主架構，即是從React官方建立的空app(npx create-react-app my-app)，並且結合 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的必要部分(redux)部屬成的環境。  
 ```
 git clone https://github.com/unromanticman/reactjs-practice
