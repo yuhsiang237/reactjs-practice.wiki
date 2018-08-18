@@ -3,12 +3,23 @@
 一方面用來增進自己在前端React上的技能。  
 此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。
 
-## 最新版本功能 (版本號:[db66e50](https://github.com/unromanticman/reactjs-practice/tree/db66e50cfcb27f39001766c70cf0a833aef93382))
+## 最新版本功能 (版本號:[8a2865e](https://github.com/unromanticman/reactjs-practice/tree/8a2865e4cda4374fba986c900ebf54780bc5f2c8))
+* 利用recompose 拆分邏輯、JSX的SFC寫法
 * 登入
 * 登出
 * 撈取API
 
 ## commit對應的功能
+### [8a2865e](https://github.com/unromanticman/reactjs-practice/commit/8a2865e4cda4374fba986c900ebf54780bc5f2c8?diff=split)
+在此commit中可以知道如何利用recompose拆分邏輯與JSX，並自由添加LifeCycle  
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout 8a2865e4cda4374fba986c900ebf54780bc5f2c8
+npm install
+npm start
+```    
+
 ### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382?diff=split)
 在此commit中可以知道如何在react中撰寫登入、登出功能。  
 ```
