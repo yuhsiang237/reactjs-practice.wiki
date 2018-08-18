@@ -19,6 +19,11 @@ git checkout 8a2865e4cda4374fba986c900ebf54780bc5f2c8
 npm install
 npm start
 ```    
+### demo  
+描述:
+一個是將邏輯與JSX寫在一起的recompose；一個是拆分邏輯與JSX分開寫的recompose，兩種寫法在程式上不一樣，但功能皆相同。
+功能：輸入文字點擊送出會顯示出輸入的『文字』，再來點擊『清除資料』按鈕會刪除資料，『載入資料』則會呼叫API撈取資料。
+<img width="550" src="https://i.imgur.com/DiMYV4J.gif" />
 
 ### [db66e50](https://github.com/unromanticman/reactjs-practice/commit/db66e50cfcb27f39001766c70cf0a833aef93382?diff=split)
 在此commit中可以知道如何在react中撰寫登入、登出功能。  
