@@ -3,13 +3,28 @@
 一方面用來增進自己在前端React上的技能。  
 此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。
 
-## 最新版本功能 (版本號:[8a2865e](https://github.com/unromanticman/reactjs-practice/tree/8a2865e4cda4374fba986c900ebf54780bc5f2c8))
+## 最新版本功能 (版本號:[b44e02d](https://github.com/unromanticman/reactjs-practice/tree/b44e02d149c46790e4db20f28a38dfe5ad991785))
+* 表單防呆機制
 * 利用recompose 拆分邏輯、JSX的SFC寫法
 * 登入
 * 登出
 * 撈取API
 
 ## commit對應的功能
+### [b44e02d](https://github.com/unromanticman/reactjs-practice/commit/b44e02d149c46790e4db20f28a38dfe5ad991785?diff=split)
+在此commit中可以知道如何簡易的實作react的表單防呆機制。
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout b44e02d149c46790e4db20f28a38dfe5ad991785
+npm install
+npm start
+```    
+### demo  
+描述:
+這是一個表單防呆的範例，讓使用者必須填完欄位後才可送出。
+<img width="600" src="https://i.imgur.com/y3qNaTb.gif" />
+
 ### [8a2865e](https://github.com/unromanticman/reactjs-practice/commit/8a2865e4cda4374fba986c900ebf54780bc5f2c8?diff=split)
 在此commit中可以知道如何利用recompose拆分邏輯與JSX，並自由添加LifeCycle  
 ```
