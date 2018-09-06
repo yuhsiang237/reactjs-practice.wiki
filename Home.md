@@ -3,7 +3,7 @@
 一方面用來增進自己在前端React上的技能。  
 此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。
 
-## 最新版本功能 (版本號:[b44e02d](https://github.com/unromanticman/reactjs-practice/tree/b44e02d149c46790e4db20f28a38dfe5ad991785))
+## 最新版本功能 (版本號:[2694841](https://github.com/unromanticman/reactjs-practice/tree/269484146bbfc4a58e2e18f2d1b5488b3dcc74e0))
 * 可共用的action寫法，可區別不同reducer。
 * 表單防呆機制
 * 利用recompose 拆分邏輯、JSX的SFC寫法
