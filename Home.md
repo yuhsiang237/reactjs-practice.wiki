@@ -4,7 +4,7 @@
 此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。
 
 ## 最新版本功能 (版本號:[2694841](https://github.com/unromanticman/reactjs-practice/tree/269484146bbfc4a58e2e18f2d1b5488b3dcc74e0))
-* 可共用的action寫法，可區別不同reducer。
+* 可共用的action寫法，可區別不同reducer。ps.[會有個reducer名稱錯誤請看此修正](https://github.com/unromanticman/reactjs-practice/commit/899181ffc2616d231ead65903071d31517813832)
 * 表單防呆機制
 * 利用recompose 拆分邏輯、JSX的SFC寫法
 * 登入
@@ -12,6 +12,7 @@
 * 撈取API
 ### [2694841](https://github.com/unromanticman/reactjs-practice/commit/269484146bbfc4a58e2e18f2d1b5488b3dcc74e0?diff=split)
 在此commit中可以知道如何重複利用action去控制其他reducer。
+ps.[會有個reducer名稱錯誤請看此修正](https://github.com/unromanticman/reactjs-practice/commit/899181ffc2616d231ead65903071d31517813832)
 ```
 git clone https://github.com/unromanticman/reactjs-practice
 cd reactjs-practice/project
