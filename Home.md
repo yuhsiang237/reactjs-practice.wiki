@@ -1,8 +1,8 @@
 # reactjs-practice介紹
 這個專案目的在於建立一個好維護、可用性高的React js模板。  
 一方面用來增進自己在前端React上的技能。  
-此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。
-
+此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。  
+線上查看此專案運行狀態：http://react-demo.never-nop.com
 ## 最新版本功能 (版本號:[e9f2db6](https://github.com/unromanticman/reactjs-practice/tree/e9f2db612046776be9a16416dc304be2bb273651))
 * 重複利用的component撰寫範例
 * 可共用的action寫法，可區別不同reducer。ps.[會有個reducer名稱錯誤請看此修正](https://github.com/unromanticman/reactjs-practice/commit/899181ffc2616d231ead65903071d31517813832)
