@@ -24,7 +24,7 @@ npm start
 ```    
 ### demo  
 描述：點擊照順序載入資料，異步數據會依照順序觸發Async；點擊不照順序載入資料，則會無順序性載完所有資料。
-<img width="600" src="https://i.imgur.com/QRe6zjr.gif" />
+<img width="600" src="https://i.imgur.com/2go18uq.gif" />
 
 ### [e9f2db6](https://github.com/unromanticman/reactjs-practice/commit/e9f2db612046776be9a16416dc304be2bb273651?diff=split)
 在此commit中可以知道如何撰寫重複利用的component元件。
