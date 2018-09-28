@@ -36,6 +36,12 @@ npm install
 npm start
 ```    
 
+### demo  
+描述：從父元件pass state到子元件刷新refresh子元件內的state。 在輸入預設值表單輸入數字，會更新到子元件上。 
+<img width="600" src="https://camo.githubusercontent.com/e522f920374de2847451a9e49e7fc1577628bc64/68747470733a2f2f692e696d6775722e636f6d2f394d7750684c372e676966" />
+
+
+
 ### [2694841](https://github.com/unromanticman/reactjs-practice/commit/269484146bbfc4a58e2e18f2d1b5488b3dcc74e0?diff=split)
 在此commit中可以知道如何重複利用action去控制其他reducer。
 ps.[會有個reducer名稱錯誤請看此修正](https://github.com/unromanticman/reactjs-practice/commit/899181ffc2616d231ead65903071d31517813832)
