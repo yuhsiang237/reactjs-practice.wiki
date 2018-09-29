@@ -25,7 +25,7 @@ npm install
 npm start
 ```    
 ### demo  
-描述：此範例第一列樣式使用SASS、SCSS共同整合
+描述：此範例第一列樣式使用SASS、SCSS組合而成
 <img width="600" src="https://i.imgur.com/ftBElSs.gif" />
 
 ### [dc230ae](https://github.com/unromanticman/reactjs-practice/commit/dc230ae3bc1fbe400c9ba0513789a2272e75e758?diff=split)
