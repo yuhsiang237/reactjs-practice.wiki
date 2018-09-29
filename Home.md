@@ -3,7 +3,8 @@
 一方面用來增進自己在前端React上的技能。  
 此專案將 [react-redux-realworld-example-app](https://github.com/gothinkster/react-redux-realworld-example-app) 的精隨抽出，並替代複雜功能，使其成為一個平易近人、入門redux與react就能掌握的模板。  
 線上查看此專案運行狀態：http://react-demo.never-nop.com
-## 最新版本功能 (版本號:[dc230ae](https://github.com/unromanticman/reactjs-practice/tree/dc230ae3bc1fbe400c9ba0513789a2272e75e758))
+## 最新版本功能 (版本號:[2a7295a](https://github.com/unromanticman/reactjs-practice/tree/2a7295a02f56a963258fd1af29b02fee549ac581))
+* 整合SASS、SCSS
 * 無巢狀異步數據流處理（照順序載入異步資料）
 * 重複利用的component撰寫範例
 * 可共用的action寫法，可區別不同reducer。ps.[會有個reducer名稱錯誤請看此修正](https://github.com/unromanticman/reactjs-practice/commit/899181ffc2616d231ead65903071d31517813832)
@@ -12,6 +13,20 @@
 * 登入
 * 登出
 * 撈取API
+
+
+### [2a7295a](https://github.com/unromanticman/reactjs-practice/commit/2a7295a02f56a963258fd1af29b02fee549ac581?diff=split)
+在此commit中可以知道如何在React專案中整合SCSS、SASS檔案，利用了React官方文件建議之node-sass-chokidar。
+```
+git clone https://github.com/unromanticman/reactjs-practice
+cd reactjs-practice/project
+git checkout 2a7295a02f56a963258fd1af29b02fee549ac581
+npm install
+npm start
+```    
+### demo  
+描述：此範例第一列樣式使用SASS、SCSS共同整合
+<img width="600" src="https://i.imgur.com/ftBElSs.gif" />
 
 ### [dc230ae](https://github.com/unromanticman/reactjs-practice/commit/dc230ae3bc1fbe400c9ba0513789a2272e75e758?diff=split)
 在此commit中可以知道如何處理異步數據流，並可順序性的控制資料載入，即使再多資料也能無巢狀處理。
