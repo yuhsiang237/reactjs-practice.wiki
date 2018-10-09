@@ -142,8 +142,8 @@ npm start
 ## 學習 React
 
 [codecademy 免費線上課程](https://www.codecademy.com/learn/react-101)  
-裡面的 Learn ReactJS: Part I 可以理解JSX語法基礎 (我只完成了這個)  
-裡面的 Learn ReactJS: Part II (這部分我沒碰，寫法也許會更進階)
+裡面的 Learn ReactJS: Part I 可以理解JSX語法基礎
+裡面的 Learn ReactJS: Part II 如何寫可重複使用的component、SFC寫法、邏輯、視圖區分
 
 [React - 2017 iT 邦幫忙鐵人賽 30天 DOM界的彼方 系列](https://ithelp.ithome.com.tw/users/20103131/ironman/1012)  
 這系列從ES6語法不熟到建置React環境(Day14)、JSX(Day15)、State與props應用(15-24Day)，至結合Redux撰寫reducer(25-30day)
